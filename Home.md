@@ -1,6 +1,8 @@
 ¡Bienvenidos a visualización!
 
 El propósito de este espacio es mostrar un dashboard como fruto de una entrega de la materia de visualización y storytelling:
+![image](https://user-images.githubusercontent.com/12980495/218361322-f4428823-cedb-49e2-b79e-3ecbbde576e8.png)
+
 
 Para abrir el dashboard debes tener dominio uniandes.edu.co y dar click en el siguiente link:
 
